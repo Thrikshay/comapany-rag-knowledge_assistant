@@ -1,0 +1,26 @@
+[project]
+name = "ai-intern"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "thrikshay sukhdev", email = "thrikshays@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "langchain-chroma",
+    "langchain-community",
+    "langchain-groq",
+    "langchain-ollama",
+    "langchain-text-splitters",
+    "langgraph",
+    "python-dotenv",
+]
+
+[project.scripts]
+ai-intern = "ai_intern:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"

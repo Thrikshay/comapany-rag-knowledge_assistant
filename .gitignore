@@ -21,8 +21,5 @@ chroma_db/
 .DS_Store
 Thumbs.db
 
-#Do not ignore these—they should normally be committed:
-pyproject.toml
-uv.lock
-main.py
-documents/        # unless these contain private company data
+# Private company documents
+documents/
