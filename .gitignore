@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ChromaDB local persistent data
+chroma_db/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+#Do not ignore these—they should normally be committed:
+pyproject.toml
+uv.lock
+main.py
+documents/        # unless these contain private company data
